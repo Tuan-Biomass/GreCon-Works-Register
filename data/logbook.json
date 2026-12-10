@@ -16,9 +16,9 @@
     "operator": "Tim",
     "type": "FAULT",
     "event": "Control line inconsistent (Zone 3 Hammermill Discharge)",
-    "comments": "Under investigation waiting for feedback from Simon Brown",
+    "comments": "",
     "stockUsed": [],
-    "updated": 1795134250315
+    "updated": 1796946107230
   },
   {
     "id": "1792094683285",
